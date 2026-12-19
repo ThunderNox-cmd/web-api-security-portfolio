@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web &amp; API Security Assessment Report — [Target Name]</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm;
+    }
+    :root {
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #d1d5db;
+      --bg-soft: #f3f4f6;
+      --accent: #1e3a8a;
+      --code-bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.55;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px;
+      font-size: 14px;
+    }
+    header {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--accent);
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 20px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .notice {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--accent);
+      padding: 10px 14px;
+      margin: 16px 0 22px;
+      font-size: 13px;
+    }
+    h2 {
+      font-size: 16px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      margin-top: 24px;
+      page-break-after: avoid;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 13px;
+      page-break-inside: avoid;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 7px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--bg-soft); font-weight: 600; }
+    pre {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      overflow-x: auto;
+      font-size: 12px;
+      line-height: 1.45;
+      border-radius: 4px;
+      page-break-inside: avoid;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 3px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    @media print {
+      body { padding: 0; max-width: none; }
+      .page-break { page-break-before: always; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Web &amp; API Security Assessment Report</h1>
+    <div class="meta-grid">
+      <div><strong>Target / Lab:</strong> [Application or API Name]</div>
+      <div><strong>Report ID:</strong> [WEB-001 / API-001]</div>
+      <div><strong>Assessor:</strong> [Your Full Name]</div>
+      <div><strong>Assessment Date:</strong> [YYYY-MM-DD]</div>
+      <div><strong>Status:</strong> Template Placeholder</div>
+      <div><strong>Classification:</strong> Sanitized Authorized Lab Report</div>
+    </div>
+  </header>
+
+  <div class="notice">
+    <strong>Usage Note:</strong> Replace every bracketed placeholder with verified, sanitized results from an authorized lab. To export as PDF, open this file in your browser and select <em>Print &rarr; Save as PDF</em>.
+  </div>
+
+  <h2>1. Executive Summary</h2>
+  <p>[Summarize the scope, overall security posture, finding counts by severity, highest-priority risk, and recommended first remediation action in plain, non-technical language.]</p>
+
+  <h2>2. Assessment Objectives</h2>
+  <ul>
+    <li>Verify authentication, session/token handling, authorization, input validation, API controls, and business logic within the authorized scope.</li>
+    <li>Document reproducible evidence, accurate risk classification, and practical remediation recommendations.</li>
+  </ul>
+
+  <h2>3. Scope and Authorization</h2>
+  <table>
+    <tr><th>Field</th><th>Detail</th></tr>
+    <tr><td>Environment Owner</td><td>[Self-hosted Lab / Authorized Training Platform]</td></tr>
+    <tr><td>Authorization Basis</td><td>[Written approval / Lab Terms of Service]</td></tr>
+    <tr><td>In-Scope URLs / Endpoints</td><td>[http://localhost:PORT or redacted lab URL]</td></tr>
+    <tr><td>Out-of-Scope</td><td>[Third-party systems, host OS, production assets]</td></tr>
+    <tr><td>Testing Window</td><td>[YYYY-MM-DD to YYYY-MM-DD (timezone)]</td></tr>
+  </table>
+
+  <h2>4. Application Architecture</h2>
+  <p><strong>Frontend:</strong> [TBD] &nbsp;|&nbsp; <strong>Backend / API:</strong> [REST / GraphQL / TBD] &nbsp;|&nbsp; <strong>Auth:</strong> [Session / JWT / OAuth 2.0 / TBD] &nbsp;|&nbsp; <strong>Roles Tested:</strong> [Unauth, User A, User B, Admin]</p>
+
+  <h2>5. Assessment Methodology</h2>
+  <p>[Reference OWASP WSTG, OWASP Top 10:2025, and OWASP API Security Top 10:2023 steps followed during testing.]</p>
+
+  <h2>6. Tools Used</h2>
+  <ul>
+    <li>[List only tools actually used during the assessment.]</li>
+  </ul>
+
+  <h2>7. Findings Summary</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th><th>Title</th><th>Severity</th><th>CVSS v3.1</th><th>CWE</th><th>OWASP</th><th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>F-01</td><td>[Finding Title TBD]</td><td><span class="badge">[TBD]</span></td><td>[TBD]</td><td>[CWE-XXX]</td><td>[AXX / APIX]</td><td>Pending</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <h2>8. Vulnerability Title</h2>
+  <p><strong>F-01 &mdash; [Clear, Specific Vulnerability Title]</strong></p>
+
+  <h2>9. Severity and CVSS Score</h2>
+  <p><strong>Severity:</strong> [TBD] &nbsp;|&nbsp; <strong>CVSS v3.1:</strong> [TBD] &nbsp;|&nbsp; <strong>Vector:</strong> <code>[CVSS:3.1/AV:_/AC:_/PR:_/UI:_/S:_/C:_/I:_/A:_]</code></p>
+  <p>[Plain-language justification covering Attack Vector, Complexity, Privileges Required, User Interaction, and CIA impact.]</p>
+
+  <h2>10. CWE and OWASP Classification</h2>
+  <p><strong>CWE:</strong> [CWE-XXX] &nbsp;|&nbsp; <strong>OWASP:</strong> [AXX:2025 / APIX:2023]</p>
+
+  <h2>11. Affected Functionality</h2>
+  <p><strong>Endpoint:</strong> [METHOD /api/v1/...] &nbsp;|&nbsp; <strong>Parameter:</strong> [name] &nbsp;|&nbsp; <strong>Required Role:</strong> [role]</p>
+
+  <h2>12. Technical Description</h2>
+  <p>[Explain expected vs. observed behavior clearly and factually.]</p>
+
+  <h2>13. Sanitized Evidence</h2>
+  <pre>[Insert short, sanitized HTTP request/response excerpt — remove cookies, Bearer tokens, API keys, and PII.]</pre>
+  <p><em>Screenshot placeholder:</em> [Insert cropped, sanitized screenshot image here]</p>
+
+  <h2>14. Business and Technical Impact</h2>
+  <p>[Describe confidentiality, integrity, availability, and practical business impact.]</p>
+
+  <h2>15. Root Cause</h2>
+  <p>[Explain the underlying flaw, not just the symptom.]</p>
+
+  <h2>16. Remediation</h2>
+  <p><strong>Primary Fix:</strong> [Actionable fix]<br><strong>Defense-in-Depth:</strong> [Additional hardening]<br><strong>Monitoring:</strong> [Relevant log/alert indicator]</p>
+
+  <h2>17. Secure Implementation Example</h2>
+  <pre># Replace with a short, safe defensive snippet matching the target technology stack.</pre>
+
+  <h2>18. Retesting Status</h2>
+  <table>
+    <tr><th>Finding ID</th><th>Retest Date</th><th>Result</th><th>Observation</th></tr>
+    <tr><td>F-01</td><td>[Pending]</td><td>[Pending]</td><td>[Verify after fix is applied]</td></tr>
+  </table>
+
+  <h2>19. Assessment Limitations</h2>
+  <p>[State time-box, lab-only differences, untested roles, and non-destructive testing boundaries.]</p>
+
+  <h2>20. Conclusion</h2>
+  <p>[Summarize outcome, key lesson learned from this assessment, and next step.]</p>
+
+  <h2>21. References</h2>
+  <ul>
+    <li>[Official OWASP Top 10:2025 / OWASP API Security Top 10:2023 reference]</li>
+    <li>[Official MITRE CWE / FIRST CVSS / RFC reference]</li>
+  </ul>
+</body>
+</html>

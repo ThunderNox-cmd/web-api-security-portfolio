@@ -1,0 +1,51 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Secrets, tokens, and keys (never commit)
+*.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*secrets*
+*credentials*
+*password*
+*.jwk
+*.jwks
+
+# Raw proxy logs, captures, and scan exports
+*.burp
+*.har
+*.pcap
+*.pcapng
+*.cap
+*.xml
+*.gnmap
+*.sqlite
+*.db
+raw-evidence/
+unsanitized/
+tmp/
+temp/
+*.log
+
+# Archives
+*.zip
+*.tar.gz
+*.7z
+
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
