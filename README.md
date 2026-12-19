@@ -1,4 +1,6 @@
 # Web Application and API Security Portfolio
+> [Portfolio guide](PORTFOLIO_GUIDE.md): a short path to the implementation, evidence and limitations.
+
 
 This repository organizes my web application and API security study notes, assessment methodology, reusable VAPT reporting templates, secure coding references, checklists, and authorized lab tracking as I prepare for the OSCP certification and entry-level security roles.
 
